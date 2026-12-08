@@ -64,6 +64,22 @@
 
 ---
 
+## 🖼️ 软件界面与效果
+
+<div align="center">
+
+### 主界面
+
+![快捷卡片启动器主界面](docs/images/quickcard-interface-1.77.png)
+
+### 双击 Ctrl 找鼠标
+
+![双击 Ctrl 后的鼠标定位波纹效果](docs/images/mouse-locator-effect.png)
+
+</div>
+
+---
+
 ## 🖼️ 界面结构速览
 
 ```text
