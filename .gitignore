@@ -1,0 +1,26 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+
+# Local application data and developer settings
+config/settings.json
+.vscode/
+logs/
+skills/
+background-previews/
+便携卡片1.3版/
+便携卡片1.4版/
+start_chrome_debug.bat
+快捷卡片启动器1.76.spec
+打包命令.txt
+NAS发布复盘与下次发布检查.md
+card_title_preview.png
+card_title_actual_preview.png
+*.db
+Thumbs.db
